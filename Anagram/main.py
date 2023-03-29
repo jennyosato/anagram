@@ -8,6 +8,8 @@ from operator import truediv
 from re import X
 
 
+import utils.transport
+import utils.session
 def find_anagram(word, anagram):
     # [assignment] Add your code here
     so = word.replace(" ", "").lower()
@@ -18,4 +20,4 @@ def find_anagram(word, anagram):
         return False
 
 
-find_anagram("stool", "tools")
+find_anagram("stool", "loots")
